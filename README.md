@@ -32,13 +32,7 @@ Desenvolvedor full-stack com experiência que vai de **baixo nível (C / Assembl
 **Infra & outras:** Docker · APIs REST · automação (pm2, bots WhatsApp/Discord)
 
 
-## 📊 GitHub Stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=gunsleobezerra&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gunsleobezerra&layout=compact&theme=tokyonight&hide_border=true)
-
----
 
 ## 📫 Como me encontrar
 
